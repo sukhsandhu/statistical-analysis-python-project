@@ -10,7 +10,8 @@ development
   remotes/origin/main
 
 Commit history:
-* 0215967 (HEAD -> main, origin/main) Document repository evidence
+* 34ba6d2 (HEAD -> main, origin/main) Add public GitHub repository link
+* 0215967 Document repository evidence
 *   4f89dd4 Merge development evidence
 |\  
 | * ece1575 (origin/development, development) Add development branch notes
