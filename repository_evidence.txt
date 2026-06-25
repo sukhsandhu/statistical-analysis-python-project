@@ -1,17 +1,21 @@
-Local Version-Control Evidence
+Public GitHub Repository Evidence
 
-        Author: Sukh Sandhu
+Author: Sukh Sandhu
+Repository: https://github.com/sukhsandhu/statistical-analysis-python-project
 
-        Branches:
-        development
+Branches:
+development
 * main
+  remotes/origin/development
+  remotes/origin/main
 
-        Commit history:
-        *   4f89dd4 (HEAD -> main) Merge development evidence
+Commit history:
+* 0215967 (HEAD -> main, origin/main) Document repository evidence
+*   4f89dd4 Merge development evidence
 |\  
-| * ece1575 (development) Add development branch notes
+| * ece1575 (origin/development, development) Add development branch notes
 |/  
 * eb3f779 Initial capstone project structure
 
-        Submission note:
-        The project folder is organized so it can be pushed to the required public GitHub repository before final Udacity upload.
+Rubric note:
+The public repository includes multiple commits on main and an additional development branch.
